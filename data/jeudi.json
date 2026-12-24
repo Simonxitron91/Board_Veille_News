@@ -1,93 +1,100 @@
 {
   "weekday": "jeudi",
-  "generated_at": "2026-12-17T11:57:40.991767+00:00",
+  "generated_at": "2026-12-24T12:51:18.281572+00:00",
   "categories": {
     "ia": {
       "label": "Intelligence Artificielle",
       "items": [
         {
-          "title": "How Higgsfield built a fast-growing business around AI video",
-          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
           "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-          "date": "2026-12-17"
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
           "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "date": "2026-12-17"
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
           "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "date": "2026-12-17"
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
           "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "date": "2026-12-16"
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Why is the world so worried about China’s control of rare earths?",
-          "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order…",
+          "title": "AI is giving people an extreme case of future shock",
+          "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-          "date": "2026-12-17"
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "date": "2026-12-24"
         },
         {
-          "title": "These 10 charts show what changed in AI in 2026",
-          "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power…",
+          "title": "The problem with crop-based jet fuel",
+          "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans.…",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-          "date": "2026-12-17"
+          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+          "date": "2026-12-23"
         },
         {
-          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-          "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the…",
+          "title": "See the data behind our investigation of deaths at the border",
+          "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and…",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-          "date": "2026-12-16"
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Bots have taken over the internet. The data confirms it",
-          "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global…",
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on…",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-          "date": "2026-12-16"
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "date": "2026-12-23"
         },
         {
-          "title": "PerfectTed is making AI everyone’s advantage",
-          "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+          "title": "Animating worlds",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "date": "2026-12-17"
+          "url": "https://openai.com/index/animating-worlds",
+          "date": "2026-12-23"
         },
         {
-          "title": "How Deutsche Telekom turns conversation into connection",
-          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "title": "A Sonnet for Another Machine",
+          "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "date": "2026-12-16"
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "date": "2026-12-23"
         },
         {
-          "title": "How Brex is testing Daybreak to speed up security reviews",
-          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
           "source": "OpenAI News",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "date": "2026-12-16"
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "date": "2026-12-22"
         },
         {
-          "title": "The judgement bubble",
-          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
           "source": "OpenAI News",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "date": "2026-12-15"
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "source": "Google DeepMind News",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "date": "2026-12-22"
         },
         {
           "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -109,13 +116,6 @@
           "source": "Google DeepMind News",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "summary": "",
-          "source": "Google DeepMind News",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "date": "2026-12-15"
         }
       ]
     },
@@ -123,60 +123,67 @@
       "label": "Cybersécurité",
       "items": [
         {
-          "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-          "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases…",
+          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+          "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40…",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-          "date": "2026-12-17"
+          "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-          "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company…",
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An…",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-          "date": "2026-12-17"
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-          "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms,…",
+          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+          "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm…",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-          "date": "2026-12-17"
+          "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-          "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone…",
+          "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
           "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-          "date": "2026-12-17"
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-          "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
           "source": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-          "date": "2026-12-17"
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "date": "2026-12-24"
         },
         {
-          "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-          "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+          "title": "MongoDB warns of critical flaw enabling admin password resets",
+          "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
           "source": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-          "date": "2026-12-17"
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+          "date": "2026-12-24"
         },
         {
-          "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-          "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+          "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+          "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
           "source": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-          "date": "2026-12-17"
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-          "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+          "title": "Australian agencies pause online services over holidays to thwart hackers",
+          "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
           "source": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-          "date": "2026-12-16"
+          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+          "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced…",
+          "source": "Krebs on Security",
+          "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+          "date": "2026-12-21"
         },
         {
           "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -198,13 +205,6 @@
           "source": "Krebs on Security",
           "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Lawmakers Probe Data Security at ID Verification Firms",
-          "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people…",
-          "source": "Krebs on Security",
-          "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -212,32 +212,32 @@
       "label": "Économie & Marchés",
       "items": [
         {
-          "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions",
+          "title": "India’s Nasscom urges Trump’s offshoring review to include broader benefits of global tech operations",
           "summary": "",
           "source": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
-          "date": "2026-12-17"
+          "url": "https://www.investing.com/news/economy-news/indias-nasscom-urges-trumpsoffshoring-review-to-include-broader-benefits-of-global-tech-operations-5103813",
+          "date": "2026-12-24"
         },
         {
-          "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets",
+          "title": "Exclusive-Potential Democratic US presidential candidate Khanna to float universal healthcare, tax hike on wealthy, sources say",
           "summary": "",
           "source": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/crypto-crash-punishes-trumpbacked-firms-over-aggressive-bitcoin-bets-5092162",
-          "date": "2026-12-17"
+          "url": "https://www.investing.com/news/economy-news/exclusivepotential-democratic-us-presidential-candidatekhanna-to-float-universal-healthcare-tax-hike-on-wealthy-sources-say-5103796",
+          "date": "2026-12-24"
         },
         {
-          "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets",
+          "title": "US-China trade truce gives stocks Christmas lift",
           "summary": "",
           "source": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/sustainable-tech-funding-rebounds-as-investors-make-fewer-bigger-bets-5092161",
-          "date": "2026-12-17"
+          "url": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+          "date": "2026-12-24"
         },
         {
-          "title": "Brazil central bank lifts inflation forecasts, halves 2027 growth outlook",
+          "title": "ECB very likely to pause rate hikes at next meeting, Stournaras says - report",
           "summary": "",
           "source": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/brazil-central-bank-lifts-inflation-forecasts-halves-2027-growth-outlook-5092185",
-          "date": "2026-12-17"
+          "url": "https://www.investing.com/news/economy-news/ecb-very-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says--report-5103744",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -245,88 +245,88 @@
       "label": "Cryptomonnaies",
       "items": [
         {
-          "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+          "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
           "summary": "",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-          "date": "2026-12-17"
+          "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+          "date": "2026-12-24"
         },
         {
-          "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+          "title": "Experimental crypto projects are ditching decimals to let miners train AI",
           "summary": "",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-          "date": "2026-12-17"
+          "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+          "date": "2026-12-24"
         },
         {
-          "title": "Major privacy coin debuts quantum defenses on its mainnet",
+          "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
           "summary": "",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-          "date": "2026-12-17"
+          "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+          "date": "2026-12-24"
         },
         {
-          "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
           "summary": "",
           "source": "CoinDesk",
-          "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-          "date": "2026-12-16"
+          "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+          "date": "2026-12-24"
         },
         {
-          "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-          "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+          "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "date": "2026-12-17"
+          "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "2026-12-24"
         },
         {
-          "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-          "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+          "title": "US Treasury finalizes rules for state oversight of stablecoins",
+          "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "date": "2026-12-17"
+          "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "2026-12-24"
         },
         {
-          "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-          "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+          "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+          "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "date": "2026-12-17"
+          "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "2026-12-24"
         },
         {
-          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-          "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+          "title": "Here’s what happened in crypto today",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "source": "Cointelegraph",
-          "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "date": "2026-12-17"
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "2026-12-24"
         },
         {
-          "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-          "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+          "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+          "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
           "source": "Decrypt",
-          "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-          "date": "2026-12-16"
+          "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+          "date": "2026-12-23"
         },
         {
-          "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-          "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+          "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+          "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
           "source": "Decrypt",
-          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-          "date": "2026-12-16"
+          "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+          "date": "2026-12-23"
         },
         {
-          "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-          "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+          "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+          "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
           "source": "Decrypt",
-          "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-          "date": "2026-12-16"
+          "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+          "date": "2026-12-23"
         },
         {
-          "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-          "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
           "source": "Decrypt",
-          "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-          "date": "2026-12-16"
+          "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -334,88 +334,88 @@
       "label": "Géopolitique & Général",
       "items": [
         {
-          "title": "Trump vetoes Epstein files bill minutes before deadline",
-          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17"
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
         },
         {
-          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-          "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "title": "US and China agree to extend trade truce by six months",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
         },
         {
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17"
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
         },
         {
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17"
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
         },
         {
-          "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
-          "summary": "🇸🇳 Au Sénégal, plusieurs centaines de salariés des Jeux olympiques de la jeunesse réclament leurs indemnités impayées. Ils ont lancé une pétition en ligne qui a déjà recueilli plus de 1 600 signatures. Les signataires interpellent le président du comité…",
+          "title": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",
+          "summary": "🇧🇫 Au 3e sommet de l’Alliance des États du Sahel à Ouagadougou, les tentatives de rapprochement de pays européens ont été critiquées. La défense et l’intégration au sein de l’alliance étaient aussi au cœur des échanges.",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-joj-dakar-2026-des-centaines-de-collaborateurs-du-cojoj-r%C3%A9clament-leurs-salaires",
-          "date": "2026-12-17"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e",
+          "date": "2026-12-24"
         },
         {
-          "title": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
-          "summary": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau décédée à 101 ans. L'un de ses petits-fils a expliqué qu'il ne s'y rendrait pas. \"Je trouve très dur d'aller à ce point…",
+          "title": "Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts",
+          "summary": "Un attentat-suicide jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l'AFP un porte-parole du gouvernement provincial.",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
-          "date": "2026-12-17"
+          "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts",
+          "date": "2026-12-24"
         },
         {
-          "title": "Nigeria : les autorités tentent de lutter contre l'exploitation minière illégale",
-          "summary": "L'or, l'uranium ou encore le lithium sont majoritairement exploités de façon illégale au Nigeria. Les autorités souhaitent mieux contrôler ces activités, qui représentent des milliards d'euros non comptabilisés dans le PIB du pays. Face à plus de 1 500 mines…",
+          "title": "Montée de tensions au Bangladesh : “Soudain, il a sorti une machette”",
+          "summary": "Les tensions sont vives au Bangladesh. L’ancienne Première ministre Sheikh Hasina, contrainte de fuir le pays à la suite des manifestations étudiantes contre son régime autoritaire en 2024, a annoncé son désir de rentrer au pays. Des affrontements violents…",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-nigeria-les-autorit%C3%A9s-tentent-de-lutter-contre-l-exploitation-mini%C3%A8re-ill%C3%A9gale",
-          "date": "2026-12-17"
+          "url": "https://www.france24.com/fr/asie-pacifique/20261224-mont%C3%A9e-de-tensions-au-bangladesh-soudain-il-a-sorti-une-machette",
+          "date": "2026-12-24"
         },
         {
-          "title": "Somalie : une banque veut faciliter l'accès au crédit pour les femmes entrepreneures",
-          "summary": "En Somalie, les femmes jouent un rôle majeur dans l'économie informelle du pays. Selon la Banque mondiale, elles détiennent plus de la moitié des entreprises familiales. Mais elles peinent à obtenir des prêts auprès des banques. Pour répondre à cette…",
+          "title": "Au Brésil, Noël avant l'heure : les employés ont désormais droit à deux jours de repos par semaine",
+          "summary": "Depuis le 16 décembre, le Brésil limite la semaine de travail à 42 heures et garantit deux jours de repos, sans baisse de salaire. À Rio de Janeiro, cette réforme historique arrive en pleine fièvre des achats de Noël. Entre espoir d'une vie au-delà du travail…",
           "source": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-somalie-une-banque-veut-faciliter-l-acc%C3%A8s-au-cr%C3%A9dit-pour-les-femmes-entrepreneures",
-          "date": "2026-12-17"
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-au-br%C3%A9sil-no%C3%ABl-avant-l-heure-les-employ%C3%A9s-ont-d%C3%A9sormais-droit-%C3%A0-deux-jours-de-repos-par-semaine",
+          "date": "2026-12-24"
         },
         {
-          "title": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l’antisémitisme",
-          "summary": "La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille est aux Invalides, un des petits-fils de Ginette Kolinka a annoncé qu’il n’y assistera pas en raison de la présence du RN.",
+          "title": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+          "summary": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui…",
           "source": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »",
-          "summary": "A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention. A quelques mois du scrutin, les habitants ne croient plus aux promesses des candidats.",
+          "title": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+          "summary": "« Malgré l’annonce du cessez-le-feu à l’occasion du Noël catholique, les forces armées ukrainiennes continuent d’effectuer des tirs d’artillerie et des frappes avec des drones contre les positions de nos forces », a affirmé le ministère de la défense russe.…",
           "source": "Le Monde",
-          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
-          "summary": "Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et des adultes…",
+          "title": "Piratage de la commission de la carte de presse : l’homme suspecté d’avoir commis l’intrusion sera jugé, mais l’enquête se poursuit sur la diffusion des données volées",
+          "summary": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance, rendue publique lundi 21 décembre. Le premier est soupçonné d’être le pirate. Selon les informations du « Monde », un second individu a utilisé le compte ayant…",
           "source": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky salue les avancées sur l’adhésion à l’UE et espère de 45 milliards d’euros supplémentaires",
-          "summary": "A l’issue de sa rencontre à Bruxelles, jeudi, avec le président du Conseil européen, António Costa, et la présidente de la Commission européenne, Ursula von der Leyen, le président ukrainien s’est félicité de la décision d’ouvrir, d’ici à la fin de l’année,…",
+          "title": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
+          "summary": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil constitutionnel…",
           "source": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+          "date": "2026-12-24"
         }
       ]
     },
@@ -423,60 +423,60 @@
       "label": "Science",
       "items": [
         {
-          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
           "source": "Nature News",
-          "url": "https://www.nature.com/articles/d41586-026-04072-1",
-          "date": "2026-12-17"
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "date": "2026-12-23"
         },
         {
-          "title": "Gene-editing animal study retracted following death of child",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
           "source": "Nature News",
-          "url": "https://www.nature.com/articles/d41586-026-04134-4",
-          "date": "2026-12-17"
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "date": "2026-12-23"
         },
         {
-          "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.",
+          "title": "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
           "source": "Nature News",
-          "url": "https://www.nature.com/articles/d41586-026-03860-z",
-          "date": "2026-12-17"
+          "url": "https://www.nature.com/articles/s41586-026-11564-7",
+          "date": "2026-12-23"
         },
         {
-          "title": "Light from a lonely planet hints at a trio of exomoons",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+          "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic…",
           "source": "Nature News",
-          "url": "https://www.nature.com/articles/d41586-026-04075-y",
-          "date": "2026-12-16"
+          "url": "https://www.nature.com/articles/d41586-026-03609-8",
+          "date": "2026-12-23"
         },
         {
-          "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-          "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
           "source": "Ars Technica Science",
-          "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-          "date": "2026-12-15"
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Arctic saw record greening, worsening ocean acidification in 2026",
-          "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+          "title": "Hundreds of papers include randomly generated data",
+          "summary": "Only a subset of cases present the random data as genuine, though.",
           "source": "Ars Technica Science",
-          "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-          "date": "2026-12-15"
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-          "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
+          "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+          "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
           "source": "Ars Technica Science",
-          "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-          "date": "2026-12-14"
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+          "date": "2026-12-23"
         },
         {
-          "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-          "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+          "title": "We may have spotted a cluster of the Universe's first stars",
+          "summary": "The earliest stars were built with little beyond hydrogen and helium.",
           "source": "Ars Technica Science",
-          "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-          "date": "2026-12-14"
+          "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -484,60 +484,60 @@
       "label": "Politique",
       "items": [
         {
-          "title": "Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés",
-          "summary": "Les concessionnaires autoroutiers s’opposent à l’alourdissement de la fiscalité des infrastructures de longue distance envisagée par le gouvernement. Un contentieux qui pourrait compliquer les négociations futures avec ces sociétés, alors même que les…",
+          "title": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+          "summary": "Quatre médecins, dont André Grimaldi et Mady Denantes, expliquent, dans une tribune au « Monde », pourquoi la proposition de David Lisnard, candidat (Nouvelle Energie) à la présidentielle, de mettre la « Sécu » en concurrence avec les assurances privées…",
           "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Présidentielle 2027 : « La Constitution est le pacte fondamental qui unit le peuple par-delà les oppositions politiques »",
-          "summary": "A propos de l’éventuel contournement du Conseil constitutionnel qu’envisage Marine Le Pen au sujet d’un référendum sur l’immigration, le juriste Samy Benzina rappelle, dans une tribune au « Monde », que « derrière l’exigence du respect des décisions du juge…",
+          "title": "Souveraineté économique de la France : le temps des arbitrages",
+          "summary": "La quête de coûts de production toujours plus bas recherchés à l’étranger n’a pas assez intégré le risque d’interruption ou d’instrumentalisation de nos approvisionnements par des puissances étrangères. Il ne faudrait pas négliger les investissements qui…",
           "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-est-le-pacte-fondamental-qui-unit-le-peuple-par-dela-les-oppositions-politiques_6822526_3232.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/idees/article/2026/12/24/souverainete-economique-de-la-france-le-temps-des-arbitrages_6825072_3232.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "EN DIRECT, présidentielle 2027  : les dernières informations et nos réponses à vos questions",
-          "summary": "La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense.",
+          "title": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+          "summary": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale qui…",
           "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les biens vacants pour répondre à la crise",
-          "summary": "Le maire souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républicains.",
+          "title": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes prolongées",
+          "summary": "Rétrogradée de « forte » à « modérée » par Météo-France, jeudi, cette dépression tropicale quitte progressivement le nord-ouest des Tuamotu, mais se dirige vers les îles les plus habitées de la collectivité d’outre-mer.",
           "source": "Le Monde Politique",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html",
-          "date": "2026-12-17"
+          "url": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
+          "date": "2026-12-24"
         },
         {
-          "title": "L’appel de Renaud Muselier à Bruno Retailleau et Gabriel Attal : « Retirez-vous ! »",
-          "summary": "L’ancien ministre de Jacques Chirac, devenu sénateur, exhorte les candidats de l’arc central crédités de moins de 5 % dans les sondages à se désister, pour ne pas faire perdre leur camp à la présidentielle.",
+          "title": "« Insupportable », « une plaisanterie », « Mieux vaux tard que jamais »… : le changement des dates de la présidentielle agite les candidats",
+          "summary": "Après la volte-face de l’exécutif sur les dates de l’élection présidentielle, les candidats à l’Élysée se déchirent, entre partisans d’un « retour à la normale » et pourfendeurs d’une situation « insupportable ».",
           "source": "Le Point Politique",
-          "url": "https://www.lepoint.fr/politique/lappel-de-renaud-muselier-a-bruno-retailleau-et-gabriel-attal-retirez-vous-UN4IYQPVIVE3PNNS6HQSTPEBO4/",
-          "date": "2026-12-17"
+          "url": "https://www.lepoint.fr/politique/insupportable-une-plaisanterie-mieux-vaux-tard-que-jamais-le-changement-des-dates-de-la-S3TBP5HG2BEVDKLGKMWFA5FFHE/",
+          "date": "2026-12-24"
         },
         {
-          "title": "Jeunesse, Lisnard et Mélenchon : en quasi-campagne, François Hollande tranchera « fin janvier »",
-          "summary": "Quatorze ans après avoir fait de la jeunesse une priorité de sa campagne présidentielle, François Hollande a renoué avec ses vieilles recettes, ce mercredi, au Forum de la jeunesse du Val-d’Oise, à Sarcelles.",
+          "title": "Affaire Sarah Knafo en « Miss Vichy » : « Cette affiche fait de notre ville un paillasson politique »",
+          "summary": "À Toulon, un afficheur satirique a représenté l’eurodéputée Reconquête en « miss Vichy » aux côtés d’Éric Zemmour, grimé en maréchal Pétain. Elle menace de porter plainte. Le maire de Vichy, lui, dénonce une affiche « insultante ».",
           "source": "Le Point Politique",
-          "url": "https://www.lepoint.fr/politique/jeunesse-lisnard-et-melenchon-en-quasi-campagne-francois-hollande-tranchera-fin-janvier-RCC5WWOF6VFBJFIN7SO5TS2LSI/",
-          "date": "2026-12-17"
+          "url": "https://www.lepoint.fr/politique/affaire-sarah-knafo-en-miss-vichy-cette-affiche-fait-de-notre-ville-un-paillasson-politique-2CVADVCZ7ZAVPOWJCTLJO2KLUY/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Justice : pourquoi Marine Le Pen va (sans doute) se désister de son pourvoi en cassation",
-          "summary": "La Cour de cassation a écarté ce mercredi 16 décembre la QPC de la candidate du RN. Renoncer à son pourvoi écarterait tout risque d’inéligibilité, sans pour autant lui faire courir celui de faire campagne avec un bracelet électronique.",
+          "title": "Attal, Philippe, Retailleau, Hollande… On a fait tester les jeux de Noël des candidats à la présidentielle par deux créateurs de jeux vidéo",
+          "summary": "Repas simulé, cahier de vacances, jeu des sept familles… À quatre mois de la présidentielle, les prétendants à l’Élysée s’invitent au réveillon. Des spécialistes du jeu vidéo ont joué les cobayes pour Le Point.",
           "source": "Le Point Politique",
-          "url": "https://www.lepoint.fr/societe/justice-pourquoi-marine-le-pen-va-sans-doute-se-desister-de-son-pourvoi-en-cassation-JU363XH4ZJA4LEMDIUSJ573WSA/",
-          "date": "2026-12-16"
+          "url": "https://www.lepoint.fr/politique/attal-philippe-retailleau-hollande-on-a-fait-tester-les-jeux-de-noel-des-candidats-a-la-FW7BB5CQKBBWHIL7D6MRRBSQDE/",
+          "date": "2026-12-23"
         },
         {
-          "title": "Raphaël Glucksmann et Olivier Faure : même pas en photo",
-          "summary": "Et aussi : Le bon sens pour les nuls ; Borloo et son « géant » ; les 12 lapsus de l’année ; Xavier Bertrand fait des pronostics ; des antisèches pour Macron ; les Miss ont 106 ans…",
+          "title": "Présidentielle 2027 : les dates du scrutin enfin dévoilées",
+          "summary": "L’exécutif renonce au second tour du 2 mai, au lendemain des défilés de la fête du Travail, malgré les protestations venues des Insoumis.",
           "source": "Le Point Politique",
-          "url": "https://www.lepoint.fr/politique/raphael-glucksmann-et-olivier-faure-meme-pas-en-photo-KLKHIS7FKJFMBJZAXQFC7DZDSQ/",
-          "date": "2026-12-16"
+          "url": "https://www.lepoint.fr/politique/presidentielle-2027-les-dates-du-scrutin-enfin-devoilees-5E3INGBUABEVHKJZ54SMTLU4JA/",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -553,67 +553,109 @@
       "label": "Missions & Demandes de services",
       "items": [
         {
-          "title": "Automatiser des calculs mécaniques sur logiciel Simsolid",
-          "summary": "Budget : 500 € à 1 000 € - Catégories : Développement spécifique, CAO, Dessin industriel, API, Logiciel Nous recherchons un freelance pour automatiser des calculs mécaniques sur le logiciel Simsolid. Le but est de gagner du temps et de réduire les erreurs. Ce…",
+          "title": "J'ai une problème avec mon site de voyance",
+          "summary": "Budget : Moins de 500 € - Catégories : Admin système, sécurité, Gestion site web, Linux, Maintenance, Infrastructure et réseaux Voici le problème :&quot;Votre site renvoie actuellement une erreur 500 provenant d'Apache, causée par une règle incorrecte dans…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494625-automatiser-des-calculs-mecaniques-sur-logiciel-simsolid",
-          "date": "2026-12-17"
+          "url": "https://www.codeur.com/projects/494914-j-ai-une-probleme-avec-mon-site-de-voyance",
+          "date": "2026-12-24"
         },
         {
-          "title": "Développement et débogage de sites web.",
-          "summary": "Budget : Moins de 500 € - Catégories : Développement spécifique, Gestion site web, Maintenance, Front-end, Back-end Je rencontre des problèmes avec mon site : il est lent, certains éléments ne se chargent pas correctement et les redirections ne fonctionnent…",
+          "title": "Relais de maintenance Drupal : site public et intranet, astreinte",
+          "summary": "Budget : 1 000 € à 10 000 € - Catégories : Admin système, sécurité, Drupal, Gestion site web, Infogérance, Maintenance Dans le cadre d’une réponse à un marché public, je recherche un partenaire technique nommé pour prendre le relais en mon absence sur un site…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494616-developpement-et-debogage-de-sites-web",
-          "date": "2026-12-17"
+          "url": "https://www.codeur.com/projects/494912-relais-de-maintenance-drupal-site-public-et-intranet-astreinte",
+          "date": "2026-12-24"
         },
         {
-          "title": "Upgrade PHP Prestashop",
-          "summary": "Budget : Moins de 500 € - Catégories : Site E-commerce, Système de paiement, Prestashop, PHP, Migration Suite à des changements d'hébergement passant de PHP 7.3 à PHP 7.4, mon site prestashop présente des bugs et incompatibilité, ainsi qu'apparemment une…",
+          "title": "Refonte site catalogue B2B bilingue (migration PrestaShop vers site st",
+          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Site clé en main, CSS, HTML, XML, Migration ou refonte de site, CMS Bonjour, (Note aux prestataires : Suite à différents échanges techniques, nous faisons évoluer notre cahier des charges. Nous…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494619-upgrade-php-prestashop",
-          "date": "2026-12-17"
+          "url": "https://www.codeur.com/projects/494908-refonte-site-catalogue-b2b-bilingue-migration-prestashop-vers-site-st",
+          "date": "2026-12-24"
         },
         {
-          "title": "Réalisation d'une série web pour école de journalisme - PREMIUM",
-          "summary": "Budget : 500 € à 1 000 € - Catégories : Création de site internet, Site clé en main, CSS, HTML, XML, Integration HTML, Web design Nous recherchons la réalisation d'un site d'enquête (Série web pour les étudiants de l’IPJ Dauphine, Master 2 Écrit Plurimédia)…",
+          "title": "Formateur Power BI, Excel et intelligence artificielle, F/H",
+          "summary": "Budget : Moins de 500 € - Catégories : Base de données, Formation, Analyse big data, Machine Learning, ChatGPT DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des applications et…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494572-realisation-d-une-serie-web-pour-ecole-de-journalisme",
-          "date": "2026-12-16"
+          "url": "https://www.codeur.com/projects/494905-formateur-power-bi-excel-et-intelligence-artificielle-f-h",
+          "date": "2026-12-24"
         },
         {
-          "title": "Amélioration site internet",
-          "summary": "Budget : Moins de 500 € - Catégories : WordPress, Gestion site web, SEO / GEO, Experience utilisateur, Web design Bonjour, Je recherche un(e) spécialiste WordPress pour intervenir sur mon site internet : [URL visible pour les membres Pro] J'aurais besoin de…",
+          "title": "Application et site web",
+          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Développement spécifique, Application mobile, SaaS, Marketplace Créer une plateforme numérique qui facilite la mise en relation entre les particuliers, les professionnels du BTP, les…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494593-amelioration-site-internet",
-          "date": "2026-12-16"
+          "url": "https://www.codeur.com/projects/494904-application-et-site-web",
+          "date": "2026-12-24"
         },
         {
-          "title": "Site internet",
-          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Site clé en main, Développement spécifique, Système de paiement, Marketplace Bonjour, Je lance AniGarde, une plateforme française de garde d'animaux entre particuliers et professionnels (« Vos…",
+          "title": "Optimise un site web existant pour accéder première page de recherche",
+          "summary": "Budget : Moins de 500 € - Catégories : Référencement, liens, SEO / GEO, Marketing, Web Analytics Bonjour nous avons un site web apres une analyse techinique du site faite par IA il a besoin d etre optimise pour etre en premiere page de google sur 2 ou … Voir…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494576-site-internet",
-          "date": "2026-12-16"
+          "url": "https://www.codeur.com/projects/494881-optimise-un-site-web-existant-pour-acceder-premiere-page-de-recherche",
+          "date": "2026-12-23"
         },
         {
-          "title": "Maintenance de site internet PHP",
-          "summary": "Budget : Moins de 500 € - Catégories : Admin système, sécurité, Gestion site web, SEO / GEO, PHP, Maintenance Nous sommes un Club sportif affilié à la FFM ( féde Moto Francaise)qui possède un site internet développé sous PHP. Nous sommes à la recherche d'un…",
+          "title": "Designer UX/UI et web, sites et services publics, F/H",
+          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Charte graphique, Experience utilisateur, Front-end, Web design DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données,…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/434626-maintenance-de-site-internet-php",
-          "date": "2024-10-22"
+          "url": "https://www.codeur.com/projects/494876-designer-ux-ui-et-web-sites-et-services-publics-f-h",
+          "date": "2026-12-23"
         },
         {
-          "title": "Banniers site web",
-          "summary": "Budget : Moins de 500 € - Catégories : Bannière, Charte graphique, Photoshop, Web design Détails du projet : realisation des banniers pour mon site web Détails des prestations attendues : [URL visible pour les membres Pro] Voir ce projet sur Codeur",
+          "title": "Bonjour à vous tous",
+          "summary": "Budget : Moins de 500 € - Catégories : Développement spécifique, JavaScript, Base de données, Python, Logiciel Je recherche un bot capable d’automatiser le remplissage de formulaires en ligne de manière répétitive. L’objectif est que le bot puisse récupérer…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494568-banniers-site-web",
-          "date": "2026-12-16"
+          "url": "https://www.codeur.com/projects/494875-bonjour-a-vous-tous",
+          "date": "2026-12-23"
         },
         {
-          "title": "URGENT — Finalisation et corrections mineures d'un site web existant",
-          "summary": "Budget : Moins de 500 € - Catégories : Développement spécifique, CSS, HTML, XML, Gestion site web, Front-end, Integration HTML Nous sommes une agence créative et stratégique et recherchons un développeur web freelance pour une intervention urgente sur notre…",
+          "title": "Chef de projet web et maintenance d'applications (TMA), F/H",
+          "summary": "Budget : Moins de 500 € - Catégories : Gestion site web, Gestion de projet, Maintenance, Test, recette, qualification, Logiciel DataVizX est une société française de conseil et de formation. Nous réalisons des tableaux de bord, des plateformes de données, des…",
           "source": "Codeur.com",
-          "url": "https://www.codeur.com/projects/494563-urgent-finalisation-et-corrections-mineures-d-un-site-web-existant",
-          "date": "2026-12-16"
+          "url": "https://www.codeur.com/projects/494873-chef-de-projet-web-et-maintenance-d-applications-tma-f-h",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Créer un site internet pour des soins énergétiques avec prise de rdv",
+          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Site clé en main, CMS, WordPress, Web design Bonjour Anciennement esthéticienne, je me suis spécialisée et suis devenue praticienne en soins énergétiques . J’ai commencé à créer un site…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494869-creer-un-site-internet-pour-des-soins-energetiques-avec-prise-de-rdv",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Réservation en ligne",
+          "summary": "Budget : Moins de 500 € - Catégories : Création de site internet, Site clé en main, Développement spécifique, Système de paiement, API J'aimerais créer un site où les client peuvent réserver leurs courses (VTC ) faire un paiement en acompte ou la totalité sur…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494861-reservation-en-ligne",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Développeur expérimenté pour la création d'une plateforme web",
+          "summary": "Budget : 1 000 € à 10 000 € - Catégories : Création de site internet, Développement spécifique, Système de paiement, Full-stack, Back-end Bonjour, Je recherche un développeur ou une petite agence ayant déjà réalisé des plateformes web avec espace membre et…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494856-developpeur-experimente-pour-la-creation-d-une-plateforme-web",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Développement du système d'automatisation des alertes météorologiques",
+          "summary": "Budget : 1 000 € à 10 000 € - Catégories : Développement spécifique, Base de données, Back-end, API, Logiciel Développement des mécanismes permettant de détecter automatiquement les phénomènes météorologiques présentant un risque, d'analyser leur évolution et…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494851-developpement-du-systeme-d-automatisation-des-alertes-meteorologiques",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Développement d'un SaaS B2B de standard téléphonique IA pour pharmacie",
+          "summary": "Budget : 10 000 € et plus - Catégories : Développement spécifique, Téléphonie et Télécom , SaaS, Full-stack, Chatbot Bonjour, Je souhaite étudier le budget nécessaire à la création d’une plateforme SaaS B2B destinée à automatiser l’accueil téléphonique des…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494846-developpement-d-un-saas-b2b-de-standard-telephonique-ia-pour-pharmacie",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Plateforme evenementielle",
+          "summary": "Budget : 1 000 € à 10 000 € - Catégories : Création de site internet, Développement spécifique, SaaS, Full-stack, Marketplace Développement d’une plateforme web SaaS avec marketplace intégrée Je recherche un développeur freelance full-stack expérimenté pour…",
+          "source": "Codeur.com",
+          "url": "https://www.codeur.com/projects/494841-plateforme-evenementielle",
+          "date": "2026-12-22"
         }
       ]
     }
@@ -622,71 +664,67 @@
     {
       "id": "bitcoin",
       "symbol": "BIT",
-      "eur": 42703,
-      "usd": 45704,
-      "change_24h": 3.97
+      "eur": 45254,
+      "usd": 48393,
+      "change_24h": 2.32
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
-      "eur": 1338.74,
-      "usd": 1432.82,
-      "change_24h": 4.21
+      "eur": 1463.95,
+      "usd": 1565.49,
+      "change_24h": 2.84
     },
     {
       "id": "solana",
       "symbol": "SOL",
-      "eur": 53.28,
-      "usd": 57.03,
-      "change_24h": 3.04
+      "eur": 56.61,
+      "usd": 60.53,
+      "change_24h": 2.26
     },
     {
       "id": "ripple",
       "symbol": "XRP",
-      "eur": 0.717403,
-      "usd": 0.767818,
-      "change_24h": 4.29
+      "eur": 0.735985,
+      "usd": 0.787031,
+      "change_24h": 2.59
     }
   ],
   "market_indices": [],
   "mentioned_companies": [
     {
-      "name": "OpenAI",
+      "name": "Microsoft",
       "mentions": 6
     },
     {
-      "name": "Microsoft",
-      "mentions": 4
+      "name": "OpenAI",
+      "mentions": 3
     },
     {
       "name": "Anthropic",
       "mentions": 3
     },
     {
-      "name": "Google",
-      "mentions": 2
-    },
-    {
       "name": "Meta",
       "mentions": 2
     },
     {
-      "name": "Coinbase",
+      "name": "Palo Alto Networks",
       "mentions": 2
     },
     {
-      "name": "Nvidia",
+      "name": "Google",
       "mentions": 1
     }
   ],
   "investissement": {
     "signaux": [
-      "'Nvidia' mentionné 1x dans les flux du jour",
-      "'OpenAI' mentionné 6x dans les flux du jour",
+      "'OpenAI' mentionné 3x dans les flux du jour",
       "'Anthropic' mentionné 3x dans les flux du jour",
-      "'Google' mentionné 2x dans les flux du jour",
+      "'Google' mentionné 1x dans les flux du jour",
       "'Meta' mentionné 2x dans les flux du jour",
-      "'Microsoft' mentionné 4x dans les flux du jour"
+      "'Microsoft' mentionné 6x dans les flux du jour",
+      "'Bitcoin' mentionné 8x dans les flux du jour"
     ],
     "framework": "Cadre d'analyse à moyen/long terme : privilégier la diversification sectorielle plutôt que le pari sur un seul acteur IA ; suivre les échéances réglementaires (AI Act, textes nationaux) qui peuvent créer de la volatilité court-terme sur les valeurs tech ; garder une exposition mesurée à l'énergie/matières premières en période de tensions géopolitiques ; le dollar-cost averaging (investissement périodique) reste une approche disciplinée pour lisser la volatilité sur les valeurs IA et semi-conducteurs, historiquement très cycliques.",
     "disclaimer": "Ceci est une synthèse d'information générale et non une recommandation personnalisée. Elle ne remplace pas l'avis d'un conseiller en investissement financier agréé, et ne tient pas compte de votre situation personnelle."
